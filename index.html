@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Hello World!</h1>
+      <labal for="name">ชื่อ: </labal>
+      <input type="text" id="name" class="name" /><br />
+      <button type="submit">ส่งข้อมูล</button>
+      <p id="text"></p>
+      <button id="hello">คลิกฉัน</button>
+    </div>
+    <script>
+      function updateDisplay() {
+        if (document.getElementById("text").textContent === "") {
+          document.getElementById("text").textContent = `สวัสดีชาวโลก`;
+        } else {
+          document.getElementById("text").textContent = "";
+        }
+      }
+
+      document
+        .getElementById("hello")
+        .addEventListener("click", () => updateDisplay());
+
+      document
+        .getElementById("submit")
+        .addEventListener("click", () => profile());
+    </script>
+  </body>
+</html>
